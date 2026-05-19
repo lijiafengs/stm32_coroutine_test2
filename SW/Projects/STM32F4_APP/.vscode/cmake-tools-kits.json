@@ -1,0 +1,16 @@
+[
+  {
+    "name": "GNU Arm GCC",
+    "description": "GNU Arm Embedded toolchain for firmware",
+    "toolchainFile": "${workspaceFolder}/toolchain.cmake",
+    "preferredGenerator": {
+      "name": "Ninja"
+    },
+    "cmakeSettings": {
+      "ARM_GCC_BIN": "C:/SysGCC/arm-eabi/bin",
+      "CMAKE_MAKE_PROGRAM": "C:/Program Files (x86)/Microsoft Visual Studio/2019/Enterprise/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja.exe",
+      "CMAKE_BUILD_TYPE": "Debug"
+    },
+    "isTrusted": true
+  }
+]

@@ -1,0 +1,14 @@
+# GitHub Linguist language classification.
+# Count project-owned firmware as C++ and keep vendor/docs out of language stats.
+
+SW/Core/*.cpp linguist-language=C++
+SW/Core/*.hpp linguist-language=C++
+SW/Core/*.h linguist-language=C++
+
+SW/EmbeddedBSPs/** linguist-vendored
+SW/ThirdParty/** linguist-vendored
+SW/Projects/.vscode/** linguist-vendored
+SW/Projects/linker/** linguist-vendored
+
+Doc/** linguist-documentation
+*.md linguist-documentation

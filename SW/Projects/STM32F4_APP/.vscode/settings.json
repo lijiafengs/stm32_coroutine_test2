@@ -1,0 +1,14 @@
+{
+  "stm32.gccPath": "C:\\SysGCC\\arm-eabi\\bin",
+  "stm32.jlinkGdbServer": "C:\\Program Files (x86)\\SEGGER\\JLink_V490e\\JLinkGDBServerCL.exe",
+  "cmake.buildDirectory": "${workspaceFolder}\\build",
+  "cmake.generator": "Ninja",
+  "cmake.useCMakePresets": "never",
+  "cmake.showSystemKits": false,
+  "cmake.configureSettings": {
+    "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
+  },
+  "cmake.additionalKits": [
+    "${workspaceFolder}\\.vscode\\cmake-tools-kits.json"
+  ]
+}
